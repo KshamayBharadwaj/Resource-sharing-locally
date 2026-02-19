@@ -23,6 +23,12 @@ pip install -r requirements.txt
 python whatsapptest.py
 ```
 
+- Run tests:
+
+```bash
+python -m unittest discover -s tests -p "test_*.py"
+```
+
 ## Notes
 
 - Keep your machine connected to the internet while sending scheduled WhatsApp messages.
