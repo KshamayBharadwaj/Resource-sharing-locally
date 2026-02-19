@@ -6,7 +6,7 @@ __pycache__/
 .venv/
 venv/
 env/
-pywebio/venv/
+pywebio/
 
 # Tooling and test artifacts
 .pytest_cache/
