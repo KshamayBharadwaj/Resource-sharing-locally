@@ -14,6 +14,11 @@ body {
   color: #e5e7eb;
 }
 
+main {
+  width: min(100%, 920px);
+  padding: 24px;
+}
+
 /* ====== MAIN LAYOUT ====== */
 .layout {
   display: grid;
@@ -160,4 +165,21 @@ button {
   color: #e5e7eb;
   font-size: 13px;
   cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .layout {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 20px;
+  }
+
+  .big {
+    grid-row: auto;
+    padding: 32px;
+  }
+
+  .right {
+    gap: 20px;
+  }
 }
